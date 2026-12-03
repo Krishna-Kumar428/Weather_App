@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weathe_aop</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- import icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="main-div">
+        <div class="left-div">
+            <h1>Weather <span>App</span></h1>
+            <h2><span>using</span> javascript.</h2>
+        </div>
+        <main class="weather-div">
+            <header class="input-contener">
+                <input class="input-city" placeholder="Search City">
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </header>
+
+            <section class="weather-info">
+                <div class="location-data-contener">
+                    <div class="location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <h4>Jaipur</h4>
+                    </div>
+                    <h5 class="date">Fri, 10 Jun</h5>
+                </div>
+
+
+                <div class="weathr-summary-contener">
+                    <img src="images/snowy_7774348.png" alt="">
+                    <div>
+                        <h1>29 °C</h1>
+                        <h3>Clouds</h3>
+                    </div>
+                </div>
+
+
+                <div class="weather-condition-contener">
+                    <div class="humidity-wind">
+                        <img src="images/4007747.png" alt="">
+                        <div>
+                            <h5>Humidity</h5>
+                            <h5>55%</h5>
+                        </div>
+                    </div>
+
+                    <div class="humidity-wind">
+                        <img src="images/wind-sign.png" alt="">
+                        <div>
+                            <h5>Wind Speed</h5>
+                            <h5>5 M/s</h5>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="forcast-items-contener">
+                    <div class="forcast-item">
+                        <h5>05 Aug</h5>
+                        <img src="images/rainy_cloud.png" alt="">
+                        <h5>29 °C</h5>
+                    </div>
+                    <div class="forcast-item">
+                        <h5>05 Aug</h5>
+                        <img src="images/rainy_cloud.png" alt="">
+                        <h5>29 °C</h5>
+                    </div>
+                    <div class="forcast-item">
+                        <h5>05 Aug</h5>
+                        <img src="images/rainy_cloud.png" alt="">
+                        <h5>29 °C</h5>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="search-city-section" style="display: none;">
+                <img src="images/6a7855f1-6aa4-4d67-84d2-79233aad8cb5-removebg-preview (1).png" class="city-img" alt="">
+                <img src="images/underline-removebg-preview.png" width="345px" height="60px" style="margin-left: 1px;"
+                    alt="">
+                <div>
+                    <h1>Search City</h1>
+                    <h4>Find out the weathe conditions<br> of the city</h4>
+                </div>
+
+            </section>
+
+            <section class="not-found-section" style="display: none;">
+                <img src="images/small-wind-mill-.png" class="city-img" alt="">
+                <img src="images/underline-removebg-preview.png" width="345px" height="60px" alt="">
+                <div>
+                    <h1>Search City</h1>
+                    <h4>Find out the weathe conditions<br> of the city</h4>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
